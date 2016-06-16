@@ -1,1 +1,2 @@
-Welcome to the git-agile wiki!
+### Welcome to the git-agile wiki!
+-> [Detail](Detail)
