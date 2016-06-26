@@ -1,2 +1,16 @@
-### Welcome to the git-agile wiki!
--> [Detail](Detail)
+# 社内用アラーム管理システム
+
+ＸＸＸのＯＯＯをＶＶＶするためのシステムです
+
+資産管理コード: xyz12345678  
+メーリングリスト: alert-management-system@xyz.com
+
+## リンク集
++ [ログイン]()
++ [利用申請]()
++ [評価環境ログイン]()
++ [緊急連絡先一覧]()
+
+## 対応ブラウザ
++ MacOS X Chrome 40以上
++ MacOS X Safari 9以上
